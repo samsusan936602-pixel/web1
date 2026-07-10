@@ -47,6 +47,19 @@ function listFiles(directory) {
   });
 }
 
+function listAssetPaths(directory) {
+  const absolute = path.join(root, directory);
+  if (!fs.existsSync(absolute)) {
+    return [];
+  }
+
+  return fs.readdirSync(absolute, { withFileTypes: true }).flatMap((entry) => {
+    const entryPath = path.join(absolute, entry.name);
+    const relative = path.relative(root, entryPath).replace(/\\/g, "/");
+    return entry.isDirectory() ? listAssetPaths(relative) : [relative];
+  });
+}
+
 const publicFiles = [
   ...listFiles("src/components"),
   ...listFiles("src/pages"),
@@ -61,6 +74,8 @@ const forbiddenPatterns = [
   /\bHolding Company\b/i,
   /\bRegistered Company\b/i,
   /\bEIN\b/i,
+  /\b\d{2}-\d{7}\b/,
+  /\b(?:routing|account)\s*number\b/i,
   /\bMercury\b/i,
   /\b1214 W Myrtle St\b/i,
   /\b301 Carlson Parkway\b/i,
@@ -79,6 +94,13 @@ for (const file of publicFiles) {
   for (const pattern of forbiddenPatterns) {
     expect(!pattern.test(source), `Forbidden public-facing term ${pattern} found in ${file}`);
   }
+}
+
+const sensitiveAssetName = /(?:^|[/_.-])(?:ein|mercury|bank[-_ ]?(?:statement|account)|routing[-_ ]?number|company[-_ ]?registration|certificate[-_ ]?of[-_ ]?formation|credential|secret)(?:[/_.-]|$)/i;
+const sensitiveAssetExtension = /\.(?:pem|key|p12|pfx|env|csv|xlsx?|docx?)$/i;
+for (const assetPath of listAssetPaths("public")) {
+  expect(!sensitiveAssetName.test(assetPath), `Sensitive public asset name found: ${assetPath}`);
+  expect(!sensitiveAssetExtension.test(assetPath), `Sensitive public asset type found: ${assetPath}`);
 }
 
 const locale = JSON.parse(read("public/locales/en/common.json"));
@@ -173,8 +195,8 @@ expect(privacyText.includes("Business Name: ADVANINCH ONE"), "Privacy Data Contr
 expect(privacyText.includes("Legal Entity: ADVANINCH INC"), "Privacy Data Controller must identify the legal entity");
 expect(privacyText.includes("support@advaninchone.com"), "Privacy Data Controller must include the support email");
 
-expect(shippingPolicyText.includes("Orders are processed and fulfilled under ADVANINCH ONE, operated by ADVANINCH INC."), "Shipping Policy must identify the operator");
-expect(returnPolicyText.includes("This Refund Policy applies to purchases made through ADVANINCH ONE, a brand operated by ADVANINCH INC."), "Refund Policy must identify the operator");
+expect(locale.pages?.shippingPolicy?.intro?.startsWith("Orders are processed and fulfilled under ADVANINCH ONE, operated by ADVANINCH INC."), "Shipping Policy must begin with the approved operator wording");
+expect(locale.pages?.returnPolicy?.intro?.startsWith("This Refund Policy applies to purchases made through ADVANINCH ONE, a brand operated by ADVANINCH INC."), "Refund Policy must begin with the approved operator wording");
 expect(aboutText.includes("ADVANINCH ONE is operated by ADVANINCH INC."), "About page must identify the operator");
 expect(contactText.includes("ADVANINCH ONE Customer Support"), "Contact page must use the approved support identity");
 expect(contactText.includes("support@advaninchone.com"), "Contact page must include the support email");
@@ -200,6 +222,11 @@ expect(footerSource.includes("footer.businessHours"), "Footer component must ren
 expect(brevoSource.includes('|| "ADVANINCH ONE"'), "Brevo sender fallback must use the storefront brand");
 expect(brevoSource.includes('|| "support@advaninchone.com"'), "Brevo sender fallback must use the support address");
 expect(supportRouteSource.includes('name: "ADVANINCH ONE Customer Support"'), "Support recipient display name must use the storefront brand");
+expect(supportRouteSource.includes("SUPPORT_RATE_LIMIT_MAX"), "Support endpoint must define a request rate limit");
+expect(supportRouteSource.includes("res.status(429)"), "Support endpoint must return HTTP 429 when rate limited");
+expect(supportRouteSource.includes('code: "rate_limited"'), "Support endpoint must return the rate_limited error code");
+expect(supportRouteSource.includes('sizeLimit: "16kb"'), "Support endpoint must limit JSON request size");
+expect(supportRouteSource.includes("SUPPORT_MESSAGE_MAX_LENGTH"), "Support endpoint must enforce a message length limit");
 expect(envExample.includes("BREVO_SENDER_NAME=ADVANINCH ONE"), "Environment example must use the storefront sender name");
 
 if (failures.length > 0) {

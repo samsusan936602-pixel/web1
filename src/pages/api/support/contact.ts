@@ -4,6 +4,61 @@ import { getSupportRecipientEmail, sendBrevoEmail } from "@/lib/server/brevo";
 import type { ApiResult } from "@/lib/types";
 
 const validTopics = new Set(["product", "order", "accessibility", "wholesale", "returns"]);
+const SUPPORT_RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
+const SUPPORT_RATE_LIMIT_MAX = 5;
+const SUPPORT_NAME_MAX_LENGTH = 100;
+const SUPPORT_EMAIL_MAX_LENGTH = 254;
+const SUPPORT_ORDER_NUMBER_MAX_LENGTH = 100;
+const SUPPORT_MESSAGE_MAX_LENGTH = 5000;
+
+type SupportRateLimitEntry = {
+  count: number;
+  resetAt: number;
+};
+
+const supportRateLimitGlobal = globalThis as typeof globalThis & {
+  __advaninchOneSupportRateLimit?: Map<string, SupportRateLimitEntry>;
+};
+
+const supportRateLimitStore = supportRateLimitGlobal.__advaninchOneSupportRateLimit ?? new Map<string, SupportRateLimitEntry>();
+supportRateLimitGlobal.__advaninchOneSupportRateLimit = supportRateLimitStore;
+
+function getClientIp(req: NextApiRequest) {
+  const forwardedFor = req.headers["x-forwarded-for"];
+  const forwardedValue = Array.isArray(forwardedFor) ? forwardedFor[0] : forwardedFor?.split(",")[0];
+  return forwardedValue?.trim() || req.socket.remoteAddress || "unknown";
+}
+
+function pruneRateLimitStore(now: number) {
+  if (supportRateLimitStore.size < 1000) return;
+
+  for (const [clientId, entry] of supportRateLimitStore) {
+    if (entry.resetAt <= now) supportRateLimitStore.delete(clientId);
+  }
+
+  while (supportRateLimitStore.size >= 1000) {
+    const oldestClientId = supportRateLimitStore.keys().next().value as string | undefined;
+    if (!oldestClientId) break;
+    supportRateLimitStore.delete(oldestClientId);
+  }
+}
+
+function consumeSupportRateLimit(clientId: string, now = Date.now()) {
+  pruneRateLimitStore(now);
+  const existing = supportRateLimitStore.get(clientId);
+
+  if (!existing || existing.resetAt <= now) {
+    supportRateLimitStore.set(clientId, { count: 1, resetAt: now + SUPPORT_RATE_LIMIT_WINDOW_MS });
+    return 0;
+  }
+
+  if (existing.count >= SUPPORT_RATE_LIMIT_MAX) {
+    return Math.max(1, Math.ceil((existing.resetAt - now) / 1000));
+  }
+
+  existing.count += 1;
+  return 0;
+}
 
 function isEmail(value: string | undefined): value is string {
   return Boolean(value?.trim() && value.includes("@") && value.includes("."));
@@ -23,12 +78,19 @@ function validateSupportRequest(payload: Partial<SupportRequest>): Record<string
 
   if (!payload.topic || !validTopics.has(payload.topic)) fieldErrors.topic = "Choose a support topic.";
   if (!payload.name?.trim()) fieldErrors.name = "Enter your name.";
+  else if (payload.name.trim().length > SUPPORT_NAME_MAX_LENGTH) fieldErrors.name = "Keep your name under 100 characters.";
   if (!isEmail(payload.email)) fieldErrors.email = "Enter a valid email address.";
+  else if (payload.email.trim().length > SUPPORT_EMAIL_MAX_LENGTH) fieldErrors.email = "Enter an email address under 254 characters.";
   if ((payload.topic === "order" || payload.topic === "returns") && !payload.orderNumber?.trim()) {
     fieldErrors.orderNumber = "Enter the order number for order or return questions.";
   }
+  if (payload.orderNumber?.trim() && payload.orderNumber.trim().length > SUPPORT_ORDER_NUMBER_MAX_LENGTH) {
+    fieldErrors.orderNumber = "Keep the order number under 100 characters.";
+  }
   if (!payload.message?.trim() || payload.message.trim().length < 12) {
     fieldErrors.message = "Add a short message with at least 12 characters.";
+  } else if (payload.message.trim().length > SUPPORT_MESSAGE_MAX_LENGTH) {
+    fieldErrors.message = "Keep the message under 5,000 characters.";
   }
 
   return fieldErrors;
@@ -81,7 +143,20 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse<
     return;
   }
 
-  const payload = req.body as Partial<SupportRequest>;
+  const retryAfterSeconds = consumeSupportRateLimit(getClientIp(req));
+  if (retryAfterSeconds > 0) {
+    res.setHeader("Retry-After", String(retryAfterSeconds));
+    res.status(429).json({
+      ok: false,
+      error: {
+        code: "rate_limited",
+        message: "Too many support requests were submitted. Please wait before trying again."
+      }
+    });
+    return;
+  }
+
+  const payload = (req.body && typeof req.body === "object" ? req.body : {}) as Partial<SupportRequest>;
   const fieldErrors = validateSupportRequest(payload);
 
   if (Object.keys(fieldErrors).length > 0) {
@@ -130,3 +205,11 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse<
     }
   });
 }
+
+export const config = {
+  api: {
+    bodyParser: {
+      sizeLimit: "16kb"
+    }
+  }
+};
