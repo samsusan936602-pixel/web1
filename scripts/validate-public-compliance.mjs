@@ -103,6 +103,15 @@ for (const assetPath of listAssetPaths("public")) {
   expect(!sensitiveAssetExtension.test(assetPath), `Sensitive public asset type found: ${assetPath}`);
 }
 
+const robotsPath = "public/robots.txt";
+expect(exists(robotsPath), "Public robots.txt must explicitly allow crawlers");
+if (exists(robotsPath)) {
+  const robots = read(robotsPath);
+  expect(/User-agent:\s*\*/i.test(robots), "robots.txt must include a wildcard user agent");
+  expect(/Allow:\s*\//i.test(robots), "robots.txt must allow the full site");
+  expect(!/Disallow:\s*\//i.test(robots), "robots.txt must not block the full site");
+}
+
 const locale = JSON.parse(read("public/locales/en/common.json"));
 
 expect(locale.brand === "ADVANINCH ONE", "Brand must be ADVANINCH ONE");
