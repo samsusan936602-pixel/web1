@@ -1,0 +1,1163 @@
+{
+  "brand": "ADVANINCH ONE",
+  "nav": {
+    "shop": "Shop",
+    "editions": "Collections",
+    "materials": "Materials",
+    "journal": "Journal",
+    "lookbook": "Styling Handbook",
+    "search": "Search",
+    "account": "Account",
+    "bag": "Bag",
+    "language": "Language",
+    "primaryNavigation": "Primary navigation",
+    "menu": "Menu"
+  },
+  "hero": {
+    "title": "Small objects that make a room feel cared for.",
+    "body": "Thoughtful trays, vessels, candle pieces, and desk accents for entry tables, shelves, bedside corners, and the small rituals that make home feel settled.",
+    "primary": "Shop the edit",
+    "secondary": "Browse collections"
+  },
+  "home": {
+    "newArrivalsTitle": "New arrivals",
+    "newArrivalsBody": "Freshly added accents with the same calm scale, tactile materials, and giftable presence as the original edit.",
+    "giftableTitle": "Giftable objects",
+    "giftableBody": "Small pieces with enough texture, usefulness, and care notes to feel personal without needing exact measurements.",
+    "careBandTitle": "A few materials, placed with care",
+    "careBandBody": "A room feels finished when useful pieces share a material rhythm. Pair one soft textile with a grounded vessel, then add a low glow or warm metal detail.",
+    "careBandCta": "Read the care guide"
+  },
+  "sections": {
+    "categories": "Categories",
+    "featured": "Featured home accents",
+    "journal": "Material notes",
+    "related": "Pairs beautifully with"
+  },
+  "commerce": {
+    "addToCart": "Add to bag",
+    "viewProduct": "Explore the pieces",
+    "quantity": "Quantity",
+    "remove": "Remove",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "checkout": "Review selection",
+    "emptyCart": "Your bag is waiting for a small finishing touch.",
+    "freeShipping": "Free shipping over $120",
+    "lowStock": "Low stock",
+    "editorsPick": "Editor's pick",
+    "cartNotice": "Every selection is packed with a care note and protective wrapping.",
+    "cartRecovery": "Save bag for later",
+    "cartRecoverySaving": "Saving bag...",
+    "cartRecoverySaved": "Bag saved with code {{token}} for the next visit.",
+    "giftWrap": "Protective packing",
+    "returns": "7-day returns",
+    "continueShopping": "Continue shopping",
+    "freeShippingUnlocked": "Your selection qualifies for free standard shipping.",
+    "freeShippingAway": "away from free standard shipping",
+    "emptySuggestion": "Start with an editor-loved object:",
+    "purchaseDisclosure": {
+      "title": "Sold by ADVANINCH ONE.",
+      "body": "ADVANINCH ONE is operated by ADVANINCH INC, which acts as the merchant of record for this purchase. Charges will appear as \"ADVANINCH ONE\" on your card or wallet statement.",
+      "items": [
+        "Processing: 1-3 business days after payment authorization and inventory confirmation.",
+        "Standard delivery: 2-5 business days after carrier scan under normal operating conditions.",
+        "Returns: eligible unused items may be returned within 7 days of delivery.",
+        "Support: support@advaninchone.com."
+      ],
+      "safety": "Use only as directed. Keep candles and heat-sensitive items away from children, pets, drafts, and flammable materials. For lamps and powered items, follow all included safety instructions and discontinue use if the item appears damaged."
+    }
+  },
+  "checkout": {
+    "emptyCart": "Add at least one piece before starting checkout.",
+    "missingDraft": "Start checkout again so the order draft can be prepared.",
+    "cart": {
+      "label": "Bag",
+      "title": "Review your selection",
+      "intro": "Adjust quantities, confirm the shipping threshold, and continue to checkout when the edit feels right.",
+      "checkout": "Continue to checkout"
+    },
+    "steps": {
+      "label": "Checkout steps",
+      "contact": "Contact",
+      "shipping": "Shipping",
+      "payment": "Payment",
+      "review": "Review"
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Where should updates go?",
+      "intro": "Use the email address that should receive the confirmation, delivery notes, and support follow-up.",
+      "email": "Email address",
+      "continue": "Continue to shipping",
+      "creating": "Preparing checkout..."
+    },
+    "shipping": {
+      "label": "Shipping",
+      "title": "Where should the parcel go?",
+      "intro": "Add a delivery address so available standard and express rates can be shown.",
+      "continue": "Show shipping rates",
+      "loadingRates": "Loading rates...",
+      "method": "Shipping method",
+      "noRates": "Add a shipping address before choosing a rate.",
+      "fields": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "address1": "Address line 1",
+        "address2": "Address line 2",
+        "city": "City",
+        "state": "State",
+        "postalCode": "Postal code",
+        "country": "Country",
+        "phone": "Phone"
+      }
+    },
+    "payment": {
+      "label": "Payment",
+      "heading": "Review delivery and payment options",
+      "body": "Choose a shipping method, add a discount code, and review supported payment methods before final order review.",
+      "title": "Payment methods",
+      "intro": "Card and wallet choices are shown here so the final payment step stays clear and familiar.",
+      "methods": [
+        "Visa",
+        "Mastercard",
+        "Amex",
+        "PayPal",
+        "Apple Pay"
+      ],
+      "continue": "Continue to review"
+    },
+    "discount": {
+      "label": "Discount code",
+      "apply": "Apply",
+      "applying": "Applying...",
+      "accepted": "{{code}} has been applied."
+    },
+    "summary": {
+      "title": "Order summary",
+      "quantity": "Qty {{count}}",
+      "discount": "Discount {{code}}",
+      "tax": "Estimated tax"
+    },
+    "review": {
+      "label": "Review",
+      "title": "Confirm the order",
+      "intro": "Check contact, delivery, payment, items, tax, shipping, discounts, and totals before placing the order.",
+      "contact": "Contact",
+      "shipTo": "Ship to",
+      "shippingMethod": "Shipping method",
+      "payment": "Payment",
+      "paymentPreview": "Payment is handled in the secure payment step before fulfillment begins.",
+      "pending": "Pending",
+      "placeOrder": "Place order",
+      "placing": "Placing order..."
+    },
+    "confirmation": {
+      "label": "Order placed",
+      "title": "Thank you for the order",
+      "intro": "Thank you for your ADVANINCH ONE order. Order {{orderId}} has been received for review, packing, and carrier handoff.",
+      "orderNumber": "Order number",
+      "email": "Confirmation email",
+      "emailFallback": "Sent to the checkout email",
+      "nextPacking": "Packing",
+      "nextPackingBody": "Your order will be reviewed, packed, and prepared for carrier handoff within 1-3 business days after payment authorization and inventory confirmation.",
+      "nextTracking": "Tracking",
+      "nextTrackingBody": "Tracking information will be sent after carrier handoff. Standard delivery is expected within 2-5 business days after carrier scan under normal operating conditions.",
+      "nextAccount": "Account",
+      "nextAccountBody": "Eligible unused items may be returned within 7 days of delivery. Contact support before sending a return so we can provide the correct return instructions.",
+      "track": "Track order",
+      "accountPrompt": "Open account"
+    }
+  },
+  "search": {
+    "title": "Search home accents",
+    "placeholder": "Try tray, vase, candle, incense, bookend...",
+    "empty": "No matching pieces yet.",
+    "close": "Close search"
+  },
+  "collection": {
+    "count": "{{count}} pieces selected for this room moment.",
+    "sortLabel": "Sort products",
+    "featuredTitle": "Start with this piece",
+    "featuredBody": "A strong anchor object for the collection, chosen for scale, material presence, and easy placement.",
+    "materialNotesTitle": "Material notes",
+    "roomMomentTitle": "Related room moment",
+    "roomMomentCta": "Shop the moment",
+    "depth": {
+      "entryway-objects": {
+        "materialBody": "Entryway pieces work best when durable materials do the quiet work: wood for warmth, stone for weight, linen for soft storage, and brass for a small polished signal.",
+        "roomMomentBody": "Create a first surface with a hook nearby, one catchall object, and a tray or bowl that keeps daily pocket pieces visible."
+      },
+      "tabletop-vessels": {
+        "materialBody": "Tabletop vessels carry the room through shape and finish. Mix glass transparency, ceramic softness, linen texture, and honed stone so the table feels layered but not crowded.",
+        "roomMomentBody": "Style a low centerpiece with one vessel, one textile layer, and a small candle or stone cup to keep the arrangement useful."
+      },
+      "scent-glow": {
+        "materialBody": "Warm light benefits from contrast: opal glass diffuses, ceramic filters, brass reflects, and stone keeps the ritual grounded.",
+        "roomMomentBody": "Set an evening corner with a small lamp, one candle or incense piece, and matches kept close enough to make the ritual effortless."
+      },
+      "desk-accents": {
+        "materialBody": "A calmer desk needs tactile boundaries: linen under the work zone, wood for tools, brass for paper, and ceramic storage for cords or small tech.",
+        "roomMomentBody": "Build a work surface with one soft base, one upright storage piece, and a small display rail for the paper you need to see."
+      }
+    },
+    "sort": {
+      "featured": "Featured",
+      "priceAsc": "Price low to high",
+      "priceDesc": "Price high to low"
+    }
+  },
+  "account": {
+    "title": "Account",
+    "subtitle": "Sign in to manage saved orders, gifting notes, support requests, and care reminders.",
+    "email": "Email address",
+    "password": "Password",
+    "signIn": "Sign in",
+    "createAccount": "Create account",
+    "forgotPassword": "Forgot password?",
+    "previewNotice": "Use your account to keep order context, saved details, support history, return status, and care reminders in one place.",
+    "benefitOrders": "Keep recent orders and delivery updates in one calm place.",
+    "benefitGifts": "Save gift notes and wrapping preferences for thoughtful repeat gifting.",
+    "benefitCare": "Find product care notes for ceramic, brass, glass, stone, linen, and wood.",
+    "mockOrderTitle": "Recent order",
+    "mockOrderStatus": "Order VC-1048 is being prepared with careful protective packing.",
+    "emailRequired": "Enter an email address.",
+    "passwordRequired": "Enter a password.",
+    "landing": {
+      "title": "Your ADVANINCH ONE account",
+      "subtitle": "Use email code sign-in to keep orders, gifting preferences, care notes, and support requests in one calm place.",
+      "orders": {
+        "label": "Orders",
+        "body": "Recent purchases, delivery notes, tracking context, and return status appear here for signed-in customers after an order is placed."
+      },
+      "gifting": {
+        "label": "Gifting",
+        "body": "Save wrapping preferences and gift notes for repeat thank-you, host, and housewarming moments."
+      },
+      "care": {
+        "label": "Care",
+        "body": "Find material care notes for ceramic, brass, glass, stone, linen, and wood after purchase."
+      }
+    },
+    "auth": {
+      "defaultAside": "Email code access keeps account entry simple and avoids storing a password for this storefront.",
+      "login": "Log in",
+      "register": "Create account",
+      "email": "Email address",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "firstNameRequired": "Enter a first name.",
+      "lastNameRequired": "Enter a last name.",
+      "acceptsMarketing": "Send occasional material notes and new-object edits.",
+      "sendCode": "Send code",
+      "sendingCode": "Sending code...",
+      "createWithCode": "Send registration code",
+      "loginTitle": "Log in with email",
+      "loginIntro": "Enter your email and we will send a 6-digit code for account access.",
+      "loginAside": "Enter the verification code sent to your inbox to access your account.",
+      "registerTitle": "Create your account",
+      "registerIntro": "Add your name and email, then verify with a short code before the account is created.",
+      "registerAside": "Create an account with the email address you want to use for orders, support, and care reminders.",
+      "verifyTitle": "Verify your email",
+      "verifyIntro": "Enter the 6-digit code sent to your inbox to finish account access.",
+      "verifyAside": "The verification step helps protect account access and customer order details.",
+      "forgotTitle": "Password help",
+      "forgotIntro": "ADVANINCH ONE uses email code login, so there is no password to reset.",
+      "forgotAside": "Return to login and request a fresh code whenever you need account access.",
+      "passwordlessNotice": "Use email code login instead of a password. Request a new code from the login page.",
+      "backToLogin": "Back to login",
+      "code": "Verification code",
+      "codeSent": "A code was sent to {{email}}.",
+      "verify": "Verify code",
+      "verifying": "Verifying...",
+      "resend": "Resend code",
+      "resendCountdown": "Resend in {{count}}s",
+      "changeEmail": "Change email",
+      "codeResent": "A fresh code has been sent."
+    },
+    "dashboard": {
+      "label": "Account home",
+      "title": "Welcome back",
+      "intro": "A customer account home for orders, addresses, wishlist, and support requests.",
+      "orders": {
+        "title": "Recent orders",
+        "body": "Recent purchases, delivery notes, tracking context, and return status appear here for signed-in customers after an order is placed."
+      },
+      "addresses": {
+        "title": "Addresses",
+        "body": "Saved shipping addresses will make repeat gifting and home updates easier."
+      },
+      "wishlist": {
+        "title": "Wishlist",
+        "body": "Keep favorite vessels, trays, candle pieces, and desk accents for later."
+      },
+      "support": {
+        "title": "Support",
+        "body": "Questions about products, returns, accessibility, and orders will stay connected to your account."
+      }
+    }
+  },
+  "product": {
+    "details": "Object details",
+    "material": "Material",
+    "dimensions": "Dimensions",
+    "care": "Care",
+    "bestFor": "Best for",
+    "giftNote": "Gift note"
+  },
+  "editorial": {
+    "materialNotesBody": "Build a quieter shelf with a few honest materials: glazed ceramic for softness, brass for warmth, glass for light, and wood or stone for grounded texture."
+  },
+  "accessibility": {
+    "closeCart": "Close cart",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity"
+  },
+  "footer": {
+    "statement": "Original accents for considered homes.",
+    "description": "ADVANINCH ONE edits trays, vessels, candle pieces, desk accents, and useful objects for rooms that feel quietly finished.",
+    "shopLinks": [
+      {
+        "label": "Entryway Objects",
+        "href": "/collections/entryway-objects"
+      },
+      {
+        "label": "Tabletop Vessels",
+        "href": "/collections/tabletop-vessels"
+      },
+      {
+        "label": "Scent & Glow",
+        "href": "/collections/scent-glow"
+      },
+      {
+        "label": "Desk Accents",
+        "href": "/collections/desk-accents"
+      }
+    ],
+    "helpLinks": [
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "label": "Track Order",
+        "href": "/track"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact-us"
+      },
+      {
+        "label": "Shipping Policy",
+        "href": "/shipping-policy"
+      },
+      {
+        "label": "Returns & Refunds",
+        "href": "/returns-refunds"
+      },
+      {
+        "label": "Care Guide",
+        "href": "/care-guide"
+      }
+    ],
+    "aboutLinks": [
+      {
+        "label": "Our Story",
+        "href": "/about"
+      },
+      {
+        "label": "Reviews",
+        "href": "/reviews"
+      },
+      {
+        "label": "Materials",
+        "href": "/materials"
+      },
+      {
+        "label": "Styling Handbook",
+        "href": "/lookbook"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms"
+      },
+      {
+        "label": "Your Privacy Choices",
+        "href": "/your-privacy-choices"
+      }
+    ],
+    "newsletterTitle": "Notes for calmer rooms",
+    "newsletterBody": "New objects, material care, and simple styling ideas, sent occasionally.",
+    "newsletter": "Notes on new objects, material care, and simple styling ideas for calmer rooms.",
+    "email": "Email address",
+    "join": "Join",
+    "newsletterSuccess": "Thanks. Please check your inbox to confirm your subscription.",
+    "newsletterError": "Enter an email address to join the newsletter.",
+    "confirmNewsletter": "Confirm subscription",
+    "supportEmail": "support@advaninchone.com",
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms"
+      },
+      {
+        "label": "Your Privacy Choices",
+        "href": "/your-privacy-choices"
+      }
+    ],
+    "paymentLabel": "Payment methods",
+    "paymentBadges": [
+      {
+        "label": "Visa"
+      },
+      {
+        "label": "Mastercard"
+      },
+      {
+        "label": "Amex"
+      },
+      {
+        "label": "PayPal"
+      },
+      {
+        "label": "Apple Pay"
+      }
+    ],
+    "copyright": "© 2026 ADVANINCH ONE. All Rights Reserved.",
+    "shop": "SHOP",
+    "support": "SUPPORT",
+    "company": "INFO",
+    "approval": "Original accents for considered homes.",
+    "wrapping": "Protective packing",
+    "careGuide": "Care guide",
+    "about": "Our studio",
+    "stylingNotes": "Styling notes",
+    "trade": "Trade inquiries",
+    "info": "INFO",
+    "legalEntity": "ADVANINCH ONE is operated by ADVANINCH INC.",
+    "customerSupportLabel": "Customer Support:",
+    "businessHoursLabel": "Business Hours:",
+    "businessHours": "Monday-Friday",
+    "billingDescriptor": "Charges from this website will appear as \"ADVANINCH ONE\" on customer card or wallet statements."
+  },
+  "pages": {
+    "about": {
+      "title": "Our Story",
+      "intro": "ADVANINCH ONE is a tightly edited home-object shop for the small surfaces people touch every day: entries, shelves, desks, dining tables, and the quiet corners that make a room feel considered.",
+      "highlights": [
+        "Small-batch editorial edit",
+        "Material-led product notes",
+        "Objects chosen for real daily use"
+      ],
+      "sections": [
+        {
+          "title": "What we choose",
+          "body": "Every piece has to do more than decorate. It should hold a habit, solve a small friction point, or bring a clear material note to a surface that already works hard.",
+          "items": [
+            "A tray that makes keys easier to find",
+            "A vessel that gives a shelf height and air",
+            "A lamp, hook, mat, or bookend that quietly organizes a routine"
+          ]
+        },
+        {
+          "title": "How the edit is built",
+          "body": "We group products by room moment, material behavior, scale, and gifting clarity. The goal is not an endless catalog; it is a sharper set of pieces that are easy to compare and easy to place.",
+          "items": [
+            "Measured scale notes",
+            "Plain-language care guidance",
+            "Room-specific styling context"
+          ]
+        },
+        {
+          "title": "What customers should feel",
+          "body": "A good independent shop should remove doubt. Product pages explain material, dimensions, care, gift fit, and the kind of room moment each object supports before a customer reaches checkout."
+        },
+        {
+          "title": "Our operator",
+          "body": "ADVANINCH ONE is operated by ADVANINCH INC."
+        }
+      ]
+    },
+    "materials": {
+      "title": "Materials",
+      "intro": "A material library for understanding how ceramic, brass, stone, glass, linen, and wood behave in real homes: how they age, where they work best, and how to keep them looking intentional.",
+      "care": "Care",
+      "durability": "Durability",
+      "bestUses": "Best uses"
+    },
+    "lookbook": {
+      "title": "Styling handbook",
+      "intro": "A practical room-by-room guide for placing small accents with enough function, material contrast, and negative space to make each surface feel finished.",
+      "principlesLabel": "Styling principles",
+      "principles": [
+        {
+          "label": "Anchor",
+          "body": "Start with the object that gives the surface a job: a hook, tray, runner, mat, or bookend."
+        },
+        {
+          "label": "Layer",
+          "body": "Add one material contrast, such as linen against ceramic or glass beside wood."
+        },
+        {
+          "label": "Edit",
+          "body": "Leave visible space around the arrangement so the room feels lived in, not staged."
+        }
+      ]
+    },
+    "reviews": {
+      "title": "Reviews",
+      "intro": "Customer notes focused on what actually matters after delivery: scale, material feel, gift readiness, daily usefulness, and whether the piece made the surface easier to live with."
+    },
+    "newsletterConfirm": {
+      "title": "Newsletter confirmation",
+      "intro": "Confirm material notes, new-object edits, and simple styling ideas for calmer rooms.",
+      "pending": "Checking your confirmation details...",
+      "success": "{{email}} is confirmed for occasional ADVANINCH ONE notes.",
+      "materialsCta": "Explore materials"
+    },
+    "careGuide": {
+      "title": "Care guide",
+      "intro": "Simple care guidance for keeping tactile home objects in rotation instead of hidden away: clean gently, dry promptly, protect edges, and let natural materials age with character.",
+      "highlights": [
+        "Soft cloth first",
+        "No soaking or abrasive pads",
+        "Store fragile pieces with space"
+      ],
+      "sections": [
+        {
+          "title": "Ceramic and stone",
+          "body": "Use a soft damp cloth for everyday dust and marks, then dry the piece before putting it back. Avoid soaking, abrasive pads, harsh cleaners, and sudden temperature changes that can stress glaze, rims, or natural stone.",
+          "items": [
+            "Lift from the base instead of a delicate rim",
+            "Keep oils, dyes, and standing water away from porous stone",
+            "Use felt or cork under heavier pieces on painted surfaces"
+          ]
+        },
+        {
+          "title": "Brass and metal",
+          "body": "Brass will deepen with touch and air. Leave the patina for warmth, or brighten lightly with a dry jewelry cloth when you prefer a cleaner finish.",
+          "items": [
+            "Avoid water pooling around seams",
+            "Keep away from acidic cleaners",
+            "Dry after handling if the piece sits in a humid room"
+          ]
+        },
+        {
+          "title": "Linen, glass, and wood",
+          "body": "Spot clean linen with mild soap, air dry flat, and smooth by hand while slightly damp. Hand wash glass when needed and dry with a lint-free cloth. Keep wood away from standing water and refresh unfinished surfaces occasionally with a food-safe oil.",
+          "note": "If a piece is used for candles, incense, flowers, or keys, clean the surrounding surface often so residue does not become part of the finish."
+        }
+      ]
+    },
+    "shippingReturns": {
+      "title": "Shipping Policy and Returns",
+      "intro": "Shipping and returns information for orders placed through ADVANINCH ONE, including delivery timing, fragile packing, and the 7-day return window for eligible unused items.",
+      "highlights": [
+        "Free standard shipping over $120",
+        "7-day unused return window",
+        "Fragile pieces cushioned separately"
+      ],
+      "sections": [
+        {
+          "title": "Shipping",
+          "body": "Orders over $120 qualify for free standard shipping. Smaller orders ship at the standard rate shown in the bag before checkout. Express options appear only when carrier coverage and parcel protection make sense for the delivery address.",
+          "items": [
+            "Order confirmation by email",
+            "Tracking shared after carrier handoff",
+            "Care and gift notes packed with eligible pieces"
+          ]
+        },
+        {
+          "title": "Returns",
+          "body": "Unused pieces may be returned within 7 days in their original packaging. The return should be clean, complete, and packed so fragile rims, corners, polished surfaces, and textile finishes are protected on the way back.",
+          "items": [
+            "Keep the protective wrap until you decide",
+            "Use the order number when requesting help",
+            "Gift recipients can ask support for sizing or material guidance"
+          ]
+        },
+        {
+          "title": "If something arrives damaged",
+          "body": "Keep the packaging and contact support with the order number, item name, and photo file names. Support can review whether replacement, refund, or return steps are the cleanest path.",
+          "note": "Damage claims are easiest to resolve when the packaging is kept until support has reviewed the parcel details."
+        }
+      ]
+    },
+    "returns": {
+      "title": "Returns & Refunds",
+      "intro": "Start a return request for eligible unused items, damaged parcels, or incorrect items within the 7-day return window.",
+      "form": {
+        "notice": "Share the order number, item, reason, and photos when relevant so support can prepare the right next step.",
+        "orderNumber": "Order number",
+        "email": "Email address",
+        "reason": "Return reason",
+        "reasonPlaceholder": "Choose a reason",
+        "reasonScale": "The scale or finish is not right",
+        "reasonDamage": "The piece arrived damaged",
+        "reasonGift": "Gift recipient needs a different piece",
+        "lineItem": "Item to return",
+        "imageFileName": "Image file name",
+        "notes": "Notes",
+        "submit": "Request return help",
+        "submitting": "Sending request...",
+        "success": "Return request {{requestId}} has been received. Support will review the details and email the next step."
+      },
+      "sections": [
+        {
+          "title": "Before you start",
+          "body": "Return requests must be submitted within seven (7) days of delivery. Contact support@advaninchone.com with the order number, item name, reason for return, and photos when relevant before sending anything back."
+        },
+        {
+          "title": "Fragile pieces",
+          "body": "Ceramic, glass, and stone should stay protected until support confirms the return path. Original or equivalent cushioning helps protect edges and rims during the trip back."
+        },
+        {
+          "title": "Refund review",
+          "body": "Approved refunds are issued by ADVANINCH ONE to the original payment method used at checkout whenever possible after the returned item is received and reviewed. Payment provider timing can vary after a refund is submitted."
+        }
+      ]
+    },
+    "contactSupport": {
+      "title": "Contact Us",
+      "intro": "ADVANINCH ONE Customer Support can help with product questions, orders, returns, accessibility requests, and privacy questions. Clear order context helps support respond faster.",
+      "highlights": [
+        "Include order numbers when available",
+        "Ask for scale, material, or care guidance",
+        "Accessibility and privacy requests are welcome"
+      ],
+      "email": {
+        "label": "ADVANINCH ONE Customer Support",
+        "address": "support@advaninchone.com",
+        "note": "Business Hours: Monday-Friday. For order questions, include the order number so support can reply with the right context."
+      },
+      "form": {
+        "notice": "Send one clear request and include an order number when the question is tied to a purchase.",
+        "topic": "Topic",
+        "topicPlaceholder": "Choose a topic",
+        "topicProduct": "Product question",
+        "topicOrder": "Order question",
+        "topicAccessibility": "Accessibility help",
+        "topicWholesale": "Wholesale or trade",
+        "topicReturns": "Return question",
+        "name": "Name",
+        "email": "Email address",
+        "orderNumber": "Order number",
+        "message": "Message",
+        "submit": "Send support request",
+        "submitting": "Sending request...",
+        "success": "Support request {{requestId}} has been received. A reply will be sent to the email address provided."
+      },
+      "sections": [
+        {
+          "title": "Product questions",
+          "body": "Ask about material feel, finish variation, care, dimensions, or how a piece might sit beside other objects in the edit. Include the room, surface size, and any pieces you are comparing when possible."
+        },
+        {
+          "title": "Order questions",
+          "body": "Include the order number when asking about shipment status, address details, damaged packaging, delivery timing, or a return path. Clear order context helps support avoid asking for the same details twice."
+        },
+        {
+          "title": "Accessibility and privacy requests",
+          "body": "Support can help with accessible browsing questions, product information in another format, and privacy requests tied to the personal information handled through this website."
+        }
+      ]
+    },
+    "shippingPolicy": {
+      "title": "Shipping Policy",
+      "intro": "Last updated July 10, 2026. Orders are processed and fulfilled under ADVANINCH ONE, operated by ADVANINCH INC. This Shipping Policy explains how orders are prepared, packed, and handed off through this website.",
+      "highlights": [
+        "Free standard shipping over $120",
+        "Delivery estimates shown before checkout",
+        "Delay updates and cancellation options"
+      ],
+      "sections": [
+        {
+          "title": "Order processing",
+          "body": "Orders are reviewed, packed, and prepared for carrier handoff within one to three (1-3) business days after payment authorization and inventory confirmation. Tracking information is shared after carrier handoff, and carrier tracking may take up to 24 hours to show the first scan. Orders are fulfilled from authorized United States fulfillment facilities using protective packaging appropriate for home decor, fragile surfaces, candles, vessels, lamps, textiles, and other small home objects.",
+          "items": [
+            "Protective packing for fragile surfaces",
+            "Care notes included where relevant",
+            "Tracking shared after carrier handoff"
+          ]
+        },
+        {
+          "title": "Shipping rates and threshold",
+          "body": "Standard shipping is free for eligible orders over $120 before taxes, discounts, and any nonstandard shipping charges. Smaller orders use the rate shown in the bag or checkout before the order is placed, and available express options depend on carrier coverage and parcel protection needs.",
+          "items": [
+            "Free standard shipping over $120",
+            "Rates displayed before order review",
+            "Express options only where available"
+          ]
+        },
+        {
+          "title": "Standard delivery timing",
+          "body": "Under normal operating conditions, standard delivery is expected within two to five (2-5) business days after the parcel receives its first commercial carrier scan. Carrier delays, weather, address issues, holidays, fragile-item handling, and other conditions outside our direct control may affect final delivery timing."
+        },
+        {
+          "title": "Delivery estimates and delays",
+          "body": "If an order cannot ship or deliver within the stated timeframe, ADVANINCH ONE will provide an update and available options, which may include consenting to the delay, selecting a replacement where available, or cancelling the unshipped item for a refund."
+        },
+        {
+          "title": "Address accuracy",
+          "body": "Customers are responsible for entering a complete and accurate shipping address. If an address appears incomplete, support may request clarification before shipment; if a package is returned because of an incorrect address, the available next step may depend on carrier fees, item condition, and customer preference."
+        },
+        {
+          "title": "Damaged, missing, or misdelivered parcels",
+          "body": "If a parcel arrives damaged, appears missing, or is delivered to the wrong location, contact us promptly with the order number, carrier details, and photos when available. Keep the packaging until support confirms whether replacement, refund, carrier review, or return steps are appropriate."
+        }
+      ]
+    },
+    "returnPolicy": {
+      "title": "Returns & Refunds",
+      "intro": "Last updated July 10, 2026. This Refund Policy applies to purchases made through ADVANINCH ONE, a brand operated by ADVANINCH INC. ADVANINCH ONE accepts eligible unused returns within 7 days, subject to the conditions below.",
+      "highlights": [
+        "7-day returns",
+        "Unused items in protective packaging",
+        "Refunds after return review"
+      ],
+      "sections": [
+        {
+          "title": "Return window",
+          "body": "Return requests must be submitted within seven (7) days of delivery. Customers should contact support@advaninchone.com with the order number, item name, reason for return, and photos when relevant. Returns must be approved before shipment so support can provide the correct return instructions. Eligible unused items should be clean, complete, and packed safely with original or equivalent protective packaging.",
+          "items": [
+            "Request return help within 7 days of delivery",
+            "Keep protective packaging until you decide",
+            "Include the order number when contacting support"
+          ]
+        },
+        {
+          "title": "Return authorization",
+          "body": "Approved returns should be sent only after return authorization is issued by ADVANINCH ONE Customer Support. The correct return address and packing instructions will be provided privately after the request is approved.",
+          "note": "Do not send returns without return authorization. Unauthorized returns, returns sent outside the 7-day window, or items returned without adequate protective packaging may not be eligible for refund unless required by applicable law."
+        },
+        {
+          "title": "Return condition",
+          "body": "Returned pieces should be unused, undamaged, and complete. Natural variation in stone, wood, glaze, glass, brass, or textile texture is part of the material character and is not considered a defect by itself.",
+          "items": [
+            "Unused and clean",
+            "All included parts and care notes when possible",
+            "Original or equivalent protective packaging"
+          ]
+        },
+        {
+          "title": "Items with limited return eligibility",
+          "body": "Final-sale items, customized items, digital products, gift cards, items damaged after delivery, and items returned outside the return window may not be eligible for return unless required by applicable law or separately approved by support."
+        },
+        {
+          "title": "Damaged or incorrect items",
+          "body": "If an item arrives damaged or incorrect, contact us promptly with the order number, item name, and photos of the item and packaging. Support will review whether replacement, refund, repair, partial refund, or return steps are the appropriate path."
+        },
+        {
+          "title": "Refund timing and return shipping",
+          "body": "Approved refunds are issued by ADVANINCH ONE to the original payment method used at checkout whenever possible after the return is received and reviewed. Original shipping charges and return shipping costs may be nonrefundable unless the return is caused by a damaged, incorrect, or otherwise approved issue with the order.",
+          "items": [
+            "Refunds are reviewed after return receipt",
+            "Original payment method is used where possible",
+            "Bank or payment provider timing may vary"
+          ]
+        }
+      ]
+    },
+    "sizeGuide": {
+      "title": "Size guide",
+      "intro": "Use scale notes to choose trays, vessels, lamps, textiles, and desk accents that fit real surfaces.",
+      "sections": [
+        {
+          "title": "Small accents",
+          "body": "Ring dishes, pencil cups, bud vases, and match cloches work best on ledges, bedside tables, and shelves where a full-size object would feel crowded."
+        },
+        {
+          "title": "Medium surface pieces",
+          "body": "Landing trays, taper holders, desk mats, and shallow bowls need enough breathing room for daily use. Leave at least a few inches around the piece for keys, books, or glassware.",
+          "items": [
+            "Entry consoles",
+            "Nightstands",
+            "Desks",
+            "Dining tables"
+          ]
+        },
+        {
+          "title": "Larger anchors",
+          "body": "Table lamps, linen runners, bookends, and wall hooks can anchor a room moment. Check both the product footprint and the visual height before ordering."
+        }
+      ]
+    },
+    "dimensionsGuide": {
+      "title": "Dimensions guide",
+      "intro": "A practical way to read product measurements before choosing a piece for a shelf, table, entry, or desk.",
+      "sections": [
+        {
+          "title": "Read width first",
+          "body": "Width tells you how much surface the piece will claim. Compare it with the usable part of the shelf or table, not the full furniture width."
+        },
+        {
+          "title": "Check depth for walkways",
+          "body": "Depth matters most on entries, narrow shelves, and desks. A piece that is beautiful from the front can still feel too deep if it interrupts daily movement.",
+          "items": [
+            "Leave room for keys and mail on entries",
+            "Keep desk pieces behind the writing zone",
+            "Place candle pieces away from fabric edges"
+          ]
+        },
+        {
+          "title": "Use height to layer",
+          "body": "Pair one low piece with one taller object so a surface feels styled but still useful. On open shelving, vary heights while keeping the material palette calm."
+        }
+      ]
+    },
+    "faq": {
+      "title": "FAQ",
+      "intro": "Quick answers for the questions that usually decide whether a customer feels ready to check out: ordering, shipping, returns, gifting, care, and account tools.",
+      "highlights": [
+        "Fast answers before checkout",
+        "Plain return and shipping guidance",
+        "Care notes by material"
+      ],
+      "sections": [
+        {
+          "title": "Orders",
+          "body": "Browse by room moment, material, or product category, then review dimensions, care notes, gift fit, and price on each product page. The bag should make totals, shipping context, and checkout steps clear before you commit."
+        },
+        {
+          "title": "Shipping",
+          "body": "Standard shipping is shown in the bag or checkout before an order is placed. Orders are usually processed within one to three (1-3) business days after payment authorization and inventory confirmation. Standard delivery is expected within two to five (2-5) business days after the first carrier scan under normal operating conditions. Orders over $120 qualify for free standard shipping."
+        },
+        {
+          "title": "Returns",
+          "body": "Eligible unused pieces may be returned within seven (7) days of delivery in their original or equivalent protective packaging. Contact support@advaninchone.com with the order number before sending a return so we can provide return instructions."
+        },
+        {
+          "title": "Product care",
+          "body": "Each product detail page includes material, dimensions, care, best-for notes, and gift guidance. Most objects need a soft cloth, dry storage, and gentle handling around water, heat, flame, or abrasive cleaners."
+        },
+        {
+          "title": "Protective packing",
+          "body": "Pieces are packed with a care-first approach: protective cushioning, a care note where relevant, and a clear unboxing experience. Checkout should show any available packing or message options only when those services are actively offered."
+        },
+        {
+          "title": "Account",
+          "body": "The account area helps customers view order context, saved contact details, support history, return status, and care reminders where available. Customers can also contact support@advaninchone.com with an order number for help with shipment, return, or product questions."
+        }
+      ]
+    },
+    "orderTracking": {
+      "title": "Order tracking",
+      "intro": "Use the email address from checkout and the order number from your confirmation email to review order preparation, carrier handoff, estimated delivery, and support context.",
+      "highlights": [
+        "Email plus order number",
+        "Preparation and carrier stages",
+        "Damage or delay support path"
+      ],
+      "email": "Email address",
+      "orderNumber": "Order number",
+      "submit": "Request order help",
+      "previewNotice": "For order-status help, please contact support@advaninchone.com with the email address used at checkout and your order number.",
+      "success": "Support can help confirm order preparation, carrier handoff, tracking status, return steps, or damage review.",
+      "error": "Enter both an email address and order number.",
+      "sections": [
+        {
+          "title": "Order tracking",
+          "body": "Use the email address from checkout and the order number from your confirmation email to review order preparation, carrier handoff, estimated delivery, and support context. Orders are usually processed within one to three (1-3) business days after payment authorization and inventory confirmation."
+        },
+        {
+          "title": "Standard delivery timing",
+          "body": "Once the parcel is handed to the carrier, standard delivery is expected within two to five (2-5) business days under normal operating conditions."
+        },
+        {
+          "title": "For order-status help",
+          "body": "Please contact support@advaninchone.com with the email address used at checkout and your order number. Support can help confirm order preparation, carrier handoff, tracking status, return steps, or damage review."
+        },
+        {
+          "title": "Tracking issues",
+          "body": "If tracking does not update within 24 hours after carrier handoff, or if a parcel appears delayed, damaged, missing, or misdelivered, contact support@advaninchone.com with your order number."
+        }
+      ]
+    },
+    "paymentMethods": {
+      "title": "Payment methods",
+      "intro": "How ADVANINCH ONE presents secure payment choices for a calm, clear checkout experience.",
+      "sections": [
+        {
+          "title": "Accepted methods",
+          "body": "Checkout presents familiar card and wallet options including Visa, Mastercard, Amex, PayPal, and Apple Pay when those methods are available for the order."
+        },
+        {
+          "title": "Checkout clarity",
+          "body": "Payment options appear beside order totals, shipping notes, packing notes, and return guidance so customers can review the full purchase context before confirming.",
+          "items": [
+            "Clear order totals",
+            "Recognizable payment labels",
+            "Shipping and return notes visible before review"
+          ]
+        },
+        {
+          "title": "Customer confidence",
+          "body": "Payment badges in the footer are trust markers that lead here for context. They do not collect payment details on this content page."
+        }
+      ]
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "intro": "Last updated July 10, 2026. ADVANINCH ONE (\"we\", \"us\", or \"our\"), operated by ADVANINCH INC, respects your privacy. This Privacy Policy explains how we collect and use the information needed to operate the storefront, prepare orders, support customers, protect the site, and send optional messages when requested.",
+      "highlights": [
+        "No sale of customer lists",
+        "Payment details handled by providers",
+        "Privacy choices available from the footer"
+      ],
+      "sections": [
+        {
+          "title": "Data Controller",
+          "body": "Business Name: ADVANINCH ONE. Legal Entity: ADVANINCH INC. Contact: support@advaninchone.com."
+        },
+        {
+          "title": "Information we collect",
+          "body": "We may collect contact details, shipping and billing information, order contents, support messages, account preferences, wishlist activity, newsletter consent, device information, browser data, cookie data, and site interaction data.",
+          "items": [
+            "Contact and delivery details used to prepare orders",
+            "Account, wishlist, support, and newsletter preferences",
+            "Device, cookie, analytics, and fraud-prevention data"
+          ]
+        },
+        {
+          "title": "How we use information",
+          "body": "We use personal information to process purchases, send order updates, provide support, improve product discovery, maintain account tools, prevent misuse, remember preferences, comply with obligations, and send marketing only when a customer has opted in.",
+          "items": [
+            "Prepare, ship, and support orders",
+            "Maintain account and customer-service records",
+            "Improve merchandising, accessibility, and checkout clarity"
+          ]
+        },
+        {
+          "title": "Payments and sensitive data",
+          "body": "Payment details are handled by secure payment providers. ADVANINCH ONE does not intentionally store full card numbers, CVV codes, wallet credentials, or bank authentication details on this storefront.",
+          "note": "If a support request includes sensitive payment information by mistake, we will remove or avoid using it whenever reasonably possible."
+        },
+        {
+          "title": "Cookies, analytics, and advertising choices",
+          "body": "We may use cookies and similar technologies to keep the cart working, remember preferences, understand site performance, measure marketing, and protect the storefront from abuse. Where required, customers may use Your Privacy Choices to opt out of sale or sharing for cross-context behavioral advertising.",
+          "items": [
+            "Essential cookies for cart, checkout, account, and security",
+            "Analytics for product discovery and page performance",
+            "Marketing measurement only where permitted and configurable"
+          ]
+        },
+        {
+          "title": "Sharing with service providers",
+          "body": "We share information only with providers that help operate the shop, such as payment processors, fulfillment providers, third-party logistics providers, shipping carriers, email services, analytics tools, fraud-prevention services, customer-support tools, and hosting providers.",
+          "note": "We do not sell customer lists. Providers are expected to use shared information only for the services they perform for ADVANINCH ONE."
+        },
+        {
+          "title": "Customer choices and rights",
+          "body": "Depending on location, customers may request access, correction, deletion, export, or restriction of personal information. Newsletter subscribers can unsubscribe from marketing without affecting order or service messages.",
+          "items": [
+            "Access or update eligible account and order contact details",
+            "Withdraw newsletter consent",
+            "Ask support to review, delete, correct, or export eligible personal information"
+          ]
+        },
+        {
+          "title": "Your Privacy Choices",
+          "body": "The Your Privacy Choices page explains opt-out choices for sale or sharing, Global Privacy Control and other opt-out preference signals, sensitive information choices where applicable, and non-discrimination rights for privacy requests."
+        },
+        {
+          "title": "Retention, security, and updates",
+          "body": "We keep information only as long as needed for orders, fulfillment, shipping, returns, support, legal, tax, fraud-prevention, accounting, chargeback defense, and operational purposes. We use reasonable safeguards, but no online system can be guaranteed completely secure.",
+          "note": "Order, fulfillment, shipping, return, fraud-prevention, tax, and dispute records may be retained as long as reasonably needed for customer service, legal compliance, accounting, chargeback defense, and operational recordkeeping."
+        }
+      ]
+    },
+    "terms": {
+      "title": "ADVANINCH ONE Terms of Service",
+      "intro": "Last updated July 10, 2026. ADVANINCH ONE is a brand operated by ADVANINCH INC, a Colorado corporation (\"Company\"). Throughout these Terms, \"ADVANINCH ONE\", \"we\", \"us\", and \"our\" refer to ADVANINCH ONE and ADVANINCH INC. These Terms explain how customers may browse the site, place orders, use account tools, and understand product, shipping, return, refund, and customer-service information.",
+      "highlights": [
+        "Use the storefront lawfully",
+        "Review product scale before ordering",
+        "Policies may update as the shop grows"
+      ],
+      "sections": [
+        {
+          "title": "Using the website",
+          "body": "By browsing or using this website, you agree to use it for lawful personal shopping, account management, product research, and customer-support purposes.",
+          "items": [
+            "Do not interfere with site operation or security",
+            "Do not submit false, misleading, or unauthorized information",
+            "Do not copy product imagery, copy, or brand materials without permission"
+          ]
+        },
+        {
+          "title": "Product information",
+          "body": "We work to present accurate descriptions, prices, measurements, materials, care notes, availability, imagery, and use guidance. Natural materials may vary in color, grain, glaze, texture, weight, or finish.",
+          "note": "Images and room styling help customers understand scale and use, but they may not show every natural or handmade variation."
+        },
+        {
+          "title": "Orders, pricing, and acceptance",
+          "body": "An order is accepted only after payment authorization, inventory review, and an order confirmation. We may cancel or adjust an order if an item is unavailable, priced incorrectly, flagged for fraud risk, restricted by destination, or affected by an obvious listing error.",
+          "items": [
+            "Prices, discounts, taxes, and shipping rates may be reviewed before confirmation",
+            "Customers are responsible for accurate delivery and contact details",
+            "If an order cannot be fulfilled, the unfulfilled portion will be cancelled and refunded"
+          ]
+        },
+        {
+          "title": "Payment and checkout",
+          "body": "ADVANINCH ONE is operated by ADVANINCH INC, which acts as the merchant of record for purchases made through this website. Customers purchase products from the ADVANINCH ONE storefront. Supported payment methods may include major cards and digital wallets shown at checkout. Payment details are processed by secure payment providers. Customers should use only payment methods they are authorized to use.",
+          "note": "Charges from this website will appear on customer card or wallet statements as \"ADVANINCH ONE.\" If a customer does not recognize a charge, they should contact support@advaninchone.com before filing a payment dispute so we can help identify the order."
+        },
+        {
+          "title": "Shipping and delivery",
+          "body": "Delivery estimates are provided in good faith and may vary because of carrier capacity, address issues, weather, holidays, fragile-item handling, and other conditions outside our direct control. If an order cannot ship or deliver within the stated timeframe, ADVANINCH ONE will provide an update and available options, which may include consenting to the delay, selecting a replacement where available, or cancelling the unshipped item for a refund.",
+          "items": [
+            "Orders over the stated threshold may qualify for free standard shipping",
+            "Fragile pieces are packed with protective materials",
+            "Customers should review tracking and delivery details promptly"
+          ]
+        },
+        {
+          "title": "Returns, refunds, damage, and care",
+          "body": "Unused eligible items may be returned within the stated 7-day return window when they are clean, complete, and packed safely. Damaged or incorrect items should be reported promptly with order details and photos so support can review replacement, refund, or return options.",
+          "items": [
+            "Keep protective packaging until the item is accepted",
+            "Follow care notes for ceramic, glass, brass, stone, linen, and wood",
+            "Final-sale, customized, or gift-card items may have limited return eligibility"
+          ]
+        },
+        {
+          "title": "Accounts and communications",
+          "body": "Customers are responsible for keeping account access, email addresses, delivery addresses, and order information accurate. Service emails may be sent for orders, account access, returns, security, and support; marketing emails are optional.",
+          "note": "If you believe your account or order information has been used without authorization, contact support promptly."
+        },
+        {
+          "title": "Reviews and customer content",
+          "body": "Reviews should reflect honest customer experiences and should not include false, misleading, compensated-without-disclosure, or third-party content that the reviewer does not have permission to share. We may moderate reviews for relevance, safety, privacy, or authenticity."
+        },
+        {
+          "title": "Intellectual property",
+          "body": "The ADVANINCH ONE name, product photography, editorial copy, layouts, product selections, icons, and visual presentation belong to ADVANINCH ONE or its licensors and may not be reused commercially without permission."
+        },
+        {
+          "title": "Availability and liability",
+          "body": "We aim to keep the storefront available and accurate, but online services can experience interruptions, errors, or outdated information. To the extent permitted by law, ADVANINCH ONE is not responsible for indirect, incidental, or consequential losses from site use, delayed access, or unavailable products."
+        },
+        {
+          "title": "Customer Support",
+          "body": "ADVANINCH ONE Customer Support is available by email at support@advaninchone.com during business hours, Monday-Friday. Include the order number when contacting support about a purchase so the request can be reviewed with the correct context."
+        },
+        {
+          "title": "Changes to these terms",
+          "body": "We may update these terms as the shop, checkout, account tools, policies, or legal requirements change. The current version will be posted on this page with the latest update date.",
+          "note": "These terms are effective as of the \"Last updated\" date shown above and apply to purchases made through this website."
+        }
+      ]
+    },
+    "accessibilityStatement": {
+      "title": "Accessibility",
+      "intro": "ADVANINCH ONE aims to make browsing, gifting, and account preview flows clear and usable across devices.",
+      "sections": [
+        {
+          "title": "Design approach",
+          "body": "The storefront uses semantic page structure, visible focus styles, clear labels, and responsive layouts for small and large screens."
+        },
+        {
+          "title": "Keyboard and forms",
+          "body": "Navigation, buttons, forms, cart controls, search, and order-preview fields are designed to remain reachable by keyboard with labels that explain what each input needs.",
+          "items": [
+            "Visible focus indicators",
+            "Named form fields and buttons",
+            "Error messages placed near the related form"
+          ]
+        },
+        {
+          "title": "Motion preferences",
+          "body": "Motion is designed to be restrained and reduced when visitors prefer reduced motion in their system settings."
+        },
+        {
+          "title": "Responsive reading",
+          "body": "Pages are designed to keep text readable on phones, tablets, and desktop screens, with stacked layouts for dense support content and trust information."
+        },
+        {
+          "title": "Ongoing improvements",
+          "body": "We will keep reviewing keyboard behavior, screen reader labels, color contrast, form errors, mobile layouts, and checkout clarity as the shop grows.",
+          "note": "Customers can use the support links in the footer to report accessibility issues or request help with an order."
+        }
+      ]
+    },
+    "yourPrivacyChoices": {
+      "title": "Your Privacy Choices",
+      "intro": "Use this page to understand and exercise privacy choices for personal information handled by ADVANINCH ONE through this website.",
+      "highlights": [
+        "Opt out of sale or sharing",
+        "Global Privacy Control recognized where required",
+        "No account required for privacy choices"
+      ],
+      "sections": [
+        {
+          "title": "Opt out of sale or sharing",
+          "body": "Where privacy law gives you the right to opt out of sale or sharing of personal information, you may contact us with that request through the support form or another published contact method. You do not need to create an account to make this request.",
+          "items": [
+            "Use Contact Us for privacy requests",
+            "Include the email address tied to the request",
+            "Do not send unnecessary sensitive information"
+          ]
+        },
+        {
+          "title": "Opt-out preference signals",
+          "body": "Where required, we will treat Global Privacy Control and similar user-enabled opt-out preference signals as a request to opt out of sale or sharing for the browser or device sending the signal."
+        },
+        {
+          "title": "Sensitive information choices",
+          "body": "We do not ask customers to submit sensitive payment authentication details through support messages. If sensitive information is used or disclosed for purposes that require a separate choice, we will provide the applicable method for limiting that use."
+        },
+        {
+          "title": "Access, deletion, correction, and portability",
+          "body": "Depending on your location, you may request access to, deletion of, correction of, or export of eligible personal information. We may need enough information to verify and process the request, and we will use verification information only for that purpose."
+        },
+        {
+          "title": "Non-discrimination",
+          "body": "We will not deny goods or services, charge a different price, or provide a different level of service because you exercised applicable privacy rights. Some services may require information needed to complete the requested transaction."
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "productTitle": "Customer reviews",
+    "summary": "{{count}} reviews with an average rating of {{rating}}.",
+    "empty": "No reviews for this piece yet.",
+    "emptyState": "Be the first to share how this piece works in your room.",
+    "loading": "Loading reviews...",
+    "verified": "Verified purchase",
+    "ratingLabel": "{{rating}} out of 5 stars",
+    "byline": "Shared by {{name}}",
+    "form": {
+      "rating": "Rating",
+      "ratingPlaceholder": "Choose a rating",
+      "ratingOption": "{{count}} stars",
+      "title": "Review title",
+      "body": "Review",
+      "authorName": "Display name",
+      "email": "Email address",
+      "orderId": "Order number",
+      "submit": "Submit review",
+      "submitting": "Submitting review...",
+      "success": "Review received. Thank you for sharing how the piece lives in your room."
+    }
+  },
+  "emails": {
+    "orderConfirmation": {
+      "subject": "Your ADVANINCH ONE order confirmation",
+      "body": "Thank you for your ADVANINCH ONE order. Billing descriptor: ADVANINCH ONE. Support: support@advaninchone.com. Your order will be reviewed, packed, and prepared for carrier handoff within 1-3 business days after payment authorization and inventory confirmation. Tracking information will be sent after carrier handoff. Eligible unused items may be returned within 7 days of delivery. Please contact support before sending a return so we can provide the correct return instructions."
+    },
+    "shippingConfirmation": {
+      "subject": "Your ADVANINCH ONE order has shipped",
+      "body": "Your ADVANINCH ONE order has been handed to the carrier. Tracking number: [tracking number]. Carrier: [carrier name]. Standard delivery is expected within 2-5 business days after carrier scan under normal operating conditions. If tracking does not update within 24 hours, or if the package appears delayed, damaged, missing, or misdelivered, contact support@advaninchone.com with your order number."
+    }
+  }
+}
