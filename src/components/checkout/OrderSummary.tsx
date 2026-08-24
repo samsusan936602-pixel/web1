@@ -9,7 +9,7 @@ import type { Money } from "@/lib/types";
 type OrderSummaryProps = {
   discount?: DiscountCodeResult;
   shippingRate?: ShippingRate;
-  tax?: Money;
+  tax?: Money | null;
   total?: Money;
 };
 
@@ -24,8 +24,8 @@ export function OrderSummary({ discount, shippingRate, tax, total }: OrderSummar
   const { quote } = useCart();
   const discountAmount = discount?.accepted ? discount.amount?.amount ?? 0 : 0;
   const shipping = shippingRate?.price ?? quote.shipping;
-  const computedTax = tax ?? money(Math.max(0, quote.subtotal.amount - discountAmount) * 0.0825);
-  const computedTotal = total ?? money(Math.max(0, quote.subtotal.amount - discountAmount) + shipping.amount + computedTax.amount);
+  const computedTax = tax === undefined ? money(Math.max(0, quote.subtotal.amount - discountAmount) * 0.0825) : tax;
+  const computedTotal = total ?? money(Math.max(0, quote.subtotal.amount - discountAmount) + shipping.amount + (computedTax?.amount ?? 0));
 
   return (
     <aside className="checkout-summary" aria-label={t("checkout.summary.title")}>
@@ -54,7 +54,10 @@ export function OrderSummary({ discount, shippingRate, tax, total }: OrderSummar
           <div><span>{t("checkout.summary.discount", { code: discount.code })}</span><strong>-{formatMoney(discount.amount ?? money(0), locale)}</strong></div>
         ) : null}
         <div><span>{t("commerce.shipping")}</span><strong>{formatMoney(shipping, locale)}</strong></div>
-        <div><span>{t("checkout.summary.tax")}</span><strong>{formatMoney(computedTax, locale)}</strong></div>
+        <div>
+          <span>{t("checkout.summary.tax")}</span>
+          <strong>{computedTax ? formatMoney(computedTax, locale) : "Calculated at checkout"}</strong>
+        </div>
         <div className="checkout-summary__total"><span>{t("commerce.total")}</span><strong>{formatMoney(computedTotal, locale)}</strong></div>
       </div>
     </aside>

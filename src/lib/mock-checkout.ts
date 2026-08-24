@@ -63,7 +63,7 @@ export function getShippingRatesForDraft(draftId: string, shippingAddress: Shipp
   }
 
   const quote = createCartQuote(draft.cartLines);
-  const standardAmount = quote.subtotal.amount > 120 ? 0 : 12;
+  const standardAmount = quote.subtotal.amount > 120 ? 0 : 7;
 
   const rates: ShippingRate[] = [
     {

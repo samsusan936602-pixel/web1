@@ -1165,7 +1165,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
       "en": "Frosted Glass Storage Case"
     },
     "price": {
-      "amount": 14,
+      "amount": 6.99,
       "currency": "USD"
     },
     "localImage": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
@@ -1227,7 +1227,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "5g",
           "Pack Size": "10 pcs"
         },
-        "price": 14,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
         "available": true
@@ -1238,7 +1238,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "5g",
           "Pack Size": "20 pcs"
         },
-        "price": 18,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-1.avif",
         "available": true
@@ -1249,7 +1249,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "5g",
           "Pack Size": "50 pcs"
         },
-        "price": 22,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-fallback-1.jpg",
         "available": true
@@ -1260,7 +1260,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "10g",
           "Pack Size": "10 pcs"
         },
-        "price": 16,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
         "available": true
@@ -1271,7 +1271,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "10g",
           "Pack Size": "20 pcs"
         },
-        "price": 20,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-1.avif",
         "available": true
@@ -1282,7 +1282,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "10g",
           "Pack Size": "50 pcs"
         },
-        "price": 24,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-fallback-1.jpg",
         "available": true
@@ -1293,7 +1293,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "20g",
           "Pack Size": "10 pcs"
         },
-        "price": 18,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
         "available": true
@@ -1304,7 +1304,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "20g",
           "Pack Size": "20 pcs"
         },
-        "price": 22,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-1.avif",
         "available": true
@@ -1315,7 +1315,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "20g",
           "Pack Size": "50 pcs"
         },
-        "price": 26,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-fallback-1.jpg",
         "available": true
@@ -1326,7 +1326,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "30g",
           "Pack Size": "10 pcs"
         },
-        "price": 20,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
         "available": true
@@ -1337,7 +1337,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "30g",
           "Pack Size": "20 pcs"
         },
-        "price": 24,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-1.avif",
         "available": true
@@ -1348,7 +1348,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "30g",
           "Pack Size": "50 pcs"
         },
-        "price": 28,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-fallback-1.jpg",
         "available": true
@@ -1359,7 +1359,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "60g",
           "Pack Size": "10 pcs"
         },
-        "price": 22,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
         "available": true
@@ -1370,7 +1370,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "60g",
           "Pack Size": "20 pcs"
         },
-        "price": 26,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-1.avif",
         "available": true
@@ -1381,7 +1381,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "60g",
           "Pack Size": "50 pcs"
         },
-        "price": 30,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-fallback-1.jpg",
         "available": true
@@ -1392,7 +1392,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "100g",
           "Pack Size": "10 pcs"
         },
-        "price": 24,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/main.avif",
         "available": true
@@ -1403,7 +1403,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "100g",
           "Pack Size": "20 pcs"
         },
-        "price": 28,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-1.avif",
         "available": true
@@ -1414,7 +1414,7 @@ const importedReviewProducts: ImportedReviewProduct[] = [
           "Capacity": "100g",
           "Pack Size": "50 pcs"
         },
-        "price": 32,
+        "price": 6.99,
         "currency": "USD",
         "image": "/images/imported/aliexpress/arched-oak-wall-hook/detail-fallback-1.jpg",
         "available": true

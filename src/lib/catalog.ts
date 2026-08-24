@@ -92,7 +92,7 @@ export function createCartQuote(items: CartItem[]): CartQuote {
     .filter((line): line is NonNullable<typeof line> => Boolean(line));
 
   const subtotalAmount = lines.reduce((total, line) => total + line.lineTotal.amount, 0);
-  const shippingAmount = subtotalAmount > 120 || subtotalAmount === 0 ? 0 : 12;
+  const shippingAmount = subtotalAmount > 120 || subtotalAmount === 0 ? 0 : 7;
 
   return {
     lines,

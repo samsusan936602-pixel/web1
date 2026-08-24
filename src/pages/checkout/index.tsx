@@ -1,14 +1,14 @@
 ﻿import type { GetStaticProps } from "next";
 import { serverSideTranslations } from "next-i18next/pages/serverSideTranslations";
 import { CheckoutShell } from "@/components/checkout/CheckoutShell";
-import { ContactStep } from "@/components/checkout/ContactStep";
+import { EmbeddedStripeCheckout } from "@/components/checkout/EmbeddedStripeCheckout";
 import { Layout } from "@/components/Layout";
 
 export default function CheckoutPage() {
   return (
-    <Layout title="Checkout | ADVANINCH ONE" description="Start checkout with contact details and a backend-ready order draft.">
-      <CheckoutShell activeStep="contact">
-        <ContactStep />
+    <Layout title="Secure Checkout | ADVANINCH ONE" description="Secure payment with Stripe.">
+      <CheckoutShell showSteps={false} tax={null}>
+        <EmbeddedStripeCheckout />
       </CheckoutShell>
     </Layout>
   );
