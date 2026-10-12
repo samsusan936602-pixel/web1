@@ -1,5 +1,15 @@
 # Lessons Learned
 
+## Backup and Local Cleanup (2026-10-12)
+
+The existing remote already contained the current source commit, but ignored deployment scripts also needed preservation. Back up reviewed non-secret deployment scripts and maintenance instructions, then verify a fresh remote clone before removing the local checkout. Retain credentials separately. This operation does not back up server-only runtime data or configure automatic deployment.
+
+- Compare remote commit IDs and every tracked file before cleanup.
+- Review ignored files; preserve unique maintenance scripts and exclude generated archives, dependencies, caches and temporary output.
+- Never upload private keys or actual environment variables.
+- Resolve every deletion target within the explicitly authorized project directory.
+- Synchronize future server source changes back to GitHub before deploying another revision.
+
 ## Task Reviewed
 
 We established a project-level post-mortem and memory-injection workflow for this storefront project.

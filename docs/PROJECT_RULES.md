@@ -23,6 +23,9 @@
 
 ## Historical Lessons
 
+- Before local project cleanup, verify the remote backup using a fresh clone and tracked-file comparison; retain credentials independently and never commit actual environment variables or private keys.
+- After direct server source changes, synchronize those changes to GitHub before another release. A GitHub commit alone does not deploy this project.
+
 - Do not depend on the current chat as durable project memory; record reusable lessons in `docs/LESSONS_LEARNED.md`.
 - Do not create a new root-level AI rules file before checking the existing documentation structure; this project uses `docs/PROJECT_RULES.md` as the primary memory entry point.
 - Do not let documentation-only tasks modify application code, public assets, scripts, deployment files, package manifests, or framework config.
